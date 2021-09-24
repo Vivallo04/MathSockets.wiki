@@ -1,6 +1,6 @@
-\ hpla
-\ ytodo
-\ bien
+\hpla
+\ytodo
+\bien
 /kchbakchcv 
 :kakaka
 *jajaja
