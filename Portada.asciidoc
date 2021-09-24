@@ -1,7 +1,3 @@
-
-***
-
-
 Math Sockets
 Andres Vivallo ´
 Computer Engineering Department
