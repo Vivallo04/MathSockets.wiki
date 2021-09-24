@@ -1,4 +1,8 @@
-1. Math Sockets
+
+***
+
+
+Math Sockets
 Andres Vivallo ´
 Computer Engineering Department
 Instituto Tecnologico de Costa Rica ´
@@ -14,4 +18,3 @@ Computer Engineering Department
 Instituto Tecnologico de Costa Rica ´
 Cartago, Costa Rica
 cmontero255@gmail.com
-
