@@ -1,5 +1,6 @@
 
 D. Main Game States
+
 • LoadingState: Shows the Math Sockets logo while the
 game is loading.
 
