@@ -1,8 +1,9 @@
-\ sna cjah cac\
-/kchbakchcv/ jnckajcasjcask/has ckach sac
-: kakaka:
-* jajaja*
-asdadada? 
-"hahaha" 
-< haaha> 
+\sna cjah cac
+/kchbakchcv 
+:kakaka
+*jajaja
+?asdadada 
+"hahaha 
+<haaha
+>ksksk
 |
