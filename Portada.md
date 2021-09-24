@@ -1,3 +1,4 @@
+|||haha|||
 | Alineado a la izquierda | Alineado en el centro | Alineado a la derecha |
 | :---         |     :---:      |          ---: |
 | git status   | git status     | git status    |
