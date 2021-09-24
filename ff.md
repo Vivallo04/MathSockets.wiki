@@ -1,4 +1,4 @@
-\sna cjah cac
+\ sna cjah cac
 /kchbakchcv 
 :kakaka
 *jajaja
