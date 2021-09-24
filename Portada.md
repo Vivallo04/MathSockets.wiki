@@ -1,9 +1,16 @@
 
 | | Math Sockets |  |
 | :---         |     :---:      |          ---: |
-| Andres Vivallo ´
+| Andres Vivallo 
 Computer Engineering Department
-Instituto Tecnologico de Costa Rica ´
+Instituto Tecnologico de Costa Rica 
 Cartago, Costa Rica
-andresvivallo4@gmail.com   | git status     | git status    |
-| git diff     | git diff       | git diff      |
+andresvivallo4@gmail.com   | Andres Vivallo 
+Computer Engineering Department
+Instituto Tecnologico de Costa Rica 
+Cartago, Costa Rica
+andresvivallo4@gmail.com     | Cristian Montero
+Computer Engineering Department
+Instituto Tecnologico de Costa Rica 
+Cartago, Costa Rica
+cmontero255@gmail.com    |
