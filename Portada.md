@@ -1,5 +1,9 @@
 
-| Alineado a la izquierda | Alineado en el centro |  |
+| | Math Sockets |  |
 | :---         |     :---:      |          ---: |
-| git status   | git status     | git status    |
+| Andres Vivallo ´
+Computer Engineering Department
+Instituto Tecnologico de Costa Rica ´
+Cartago, Costa Rica
+andresvivallo4@gmail.com   | git status     | git status    |
 | git diff     | git diff       | git diff      |
