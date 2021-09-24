@@ -38,7 +38,7 @@ different types of tiles:
 
 *B. Class Diagram*
 
-See page 3 with Class Diagram.
+[link](https://lucid.app/lucidchart/c71ffcb2-1945-405b-9541-4590962149fa/edit?shared=true&page=0_0#) to Class Diagram
 
 *C. Design Patterns*
 
