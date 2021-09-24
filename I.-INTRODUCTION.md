@@ -1,0 +1,2 @@
+  Link to the GitHub repo: https://github.com/Vivallo04/MathSockets
+  The video game MathSockets was created using the Java programming language and LibGDX as the main framework for rendering and Kryonet creating and handling the socket connection. LibGDX is a free and open-source gamedevelopment application framework written in the Java programming language with some C and C++ components for performance dependent code. It allows for the development of desktop and mobile games by using the same code base.
