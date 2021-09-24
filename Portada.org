@@ -1,14 +1,8 @@
 
 
 | ff         |   Math Sockets      |          ff |
-| Andres Vivallo 
-Computer Engineering Department
-Instituto Tecnologico de Costa Rica 
-Cartago, Costa Rica
-andresvivallo4@gmail.com  
-| Noemí Vargas
-Computer Engineering Department
-Instituto Tecnologico de Costa Rica 
-Cartago, Costa Rica
-mimi2002@estudiantec.cr    | git status    |
-| git diff     | git diff       | git diff      |
+| Andres Vivallo |Noemí Vargas|
+|Computer Engineering Department|
+|Instituto Tecnologico de Costa Rica| 
+|Cartago, Costa Rica|
+|andresvivallo4@gmail.com | 
