@@ -1,4 +1,4 @@
-E. Data Structures
+
 
 The data structures used are the follwing:
 
