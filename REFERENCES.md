@@ -1,0 +1,1 @@
+“The catalog of design patterns,” Refactoring.Guru. [Online]. Available: https://refactoring.guru/design-patterns/catalog. [Accessed: 24- Sep-2021].
