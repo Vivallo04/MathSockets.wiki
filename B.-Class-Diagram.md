@@ -1,1 +1,1 @@
-[[https://github.com/Vivallo04/MathSockets/docs/UML/MathSockets_Class_Diagram.png]]
+[[https://github.com/Vivallo04/MathSockets/blob/master/docs/UML/MathSockets_Class_Diagram.png]]
