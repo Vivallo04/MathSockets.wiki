@@ -8,8 +8,8 @@ This document is the official documentation for the game Math Sockets. It explai
 - [Specifications](https://github.com/Vivallo04/MathSockets/wiki/1.-Maintaining-the-Integrity-of-the-Specifications) 
 - [Class Diagram](https://github.com/Vivallo04/MathSockets/wiki/Class-Diagram)
 - [Design Patterns used in the solution](https://github.com/Vivallo04/MathSockets/wiki/Design-Patterns)
-- [Game States](https://github.com/Vivallo04/MathSockets/wiki/D.-Main-Game-States)
-- [Data Structures](https://github.com/Vivallo04/MathSockets/wiki/E.-Data-Structures)
+- [Game States](https://github.com/Vivallo04/MathSockets/wiki/Main-Game-States)
+- [Data Structures](https://github.com/Vivallo04/MathSockets/wiki/Data-Structures)
 - [Algorithms](https://github.com/Vivallo04/MathSockets/wiki/Algorithms)
 - [Bugs](https://github.com/Vivallo04/MathSockets/wiki/Bugs)
 
