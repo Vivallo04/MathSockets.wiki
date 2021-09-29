@@ -4,10 +4,10 @@ This document is the official documentation for the game Math Sockets. It explai
 
 ## Index
 
-- [Specifications](https://github.com/Vivallo04/MathSockets/wiki/A.-Maintaining-the-Integrity-of-the-Specifications) to A
-- [Class Diagram](https://github.com/Vivallo04/MathSockets/wiki/B.-Class-Diagram) to B
-- [Design Patterns used in the solution](https://github.com/Vivallo04/MathSockets/wiki/C.-Design-Patterns) to C
-- [Game States](https://github.com/Vivallo04/MathSockets/wiki/D.-Main-Game-States) to D
-- [Data Structures](https://github.com/Vivallo04/MathSockets/wiki/E.-Data-Structures) to E
-- [Algorithms](https://github.com/Vivallo04/MathSockets/wiki/F.-Algorithms) to F
-- [Bugs](https://github.com/Vivallo04/MathSockets/wiki/G.-Bugs) to G
+- [Specifications](https://github.com/Vivallo04/MathSockets/wiki/A.-Maintaining-the-Integrity-of-the-Specifications) 
+- [Class Diagram](https://github.com/Vivallo04/MathSockets/wiki/B.-Class-Diagram)
+- [Design Patterns used in the solution](https://github.com/Vivallo04/MathSockets/wiki/C.-Design-Patterns)
+- [Game States](https://github.com/Vivallo04/MathSockets/wiki/D.-Main-Game-States)
+- [Data Structures](https://github.com/Vivallo04/MathSockets/wiki/E.-Data-Structures)
+- [Algorithms](https://github.com/Vivallo04/MathSockets/wiki/F.-Algorithms)
+- [Bugs](https://github.com/Vivallo04/MathSockets/wiki/G.-Bugs)
