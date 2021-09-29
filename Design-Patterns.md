@@ -16,7 +16,7 @@ public static GServer getGServerInstance(){
 
     return gameSever;
 
-    }
+}
 ```
 
 
