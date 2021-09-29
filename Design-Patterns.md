@@ -8,15 +8,15 @@ private GServer() throws IOException { init(); }
 ```
 public static GServer getGServerInstance(){
 
-if (gameSever == null) {
+    if (gameSever == null) {
 
-gameSever = new GServer();
+        gameSever = new GServer();
 
-}
+    }
 
-return gameSever;
+    return gameSever;
 
-}
+    }
 ```
 
 
