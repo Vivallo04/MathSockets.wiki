@@ -5,13 +5,13 @@ Design patterns are typical solutions to commonly occurring problems in software
 Singleton: Singleton is a creational design pattern that lets you ensure that a class has only one instance, while providing a global access point to this instance. We use singleton for the Server and Board instances so that we make sure there’s only one instance of each object at runtime. For instance:
 private GServer() throws IOException { init(); }
 
-public static GServer getGServerInstance(){
+`public static GServer getGServerInstance(){`
 
-if (gameSever == null) {
+`if (gameSever == null) {`
 
-gameSever = new GServer();
+`gameSever = new GServer();`
 
-}
+`}`
 
 return gameSever;
 
