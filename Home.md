@@ -22,3 +22,4 @@ This document is the official documentation for the game Math Sockets. It explai
 | andresvivallo4@gmail.com | mimi2002@estudiantec.cr | cmontero255@gmail.com|
 
 ### References
+“The catalog of design patterns,” Refactoring.Guru. [Online]. Available: https://refactoring.guru/design-patterns/catalog. [Accessed: 24- Sep-2021].
