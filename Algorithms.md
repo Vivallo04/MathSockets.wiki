@@ -3,7 +3,7 @@ The algorithms we development the MathSockets game are the following:
 ```
 public void render(SpriteBatch batch) {
 
-    int currentNode = 0;
+int currentNode = 0;
 
 int i = 1; // x pos
 
