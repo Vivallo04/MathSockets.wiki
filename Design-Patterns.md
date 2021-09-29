@@ -6,7 +6,7 @@ Singleton: Singleton is a creational design pattern that lets you ensure that a 
 private GServer() throws IOException { init(); }
 
 ```
-`public static GServer getGServerInstance(){`
+public static GServer getGServerInstance(){
 
 if (gameSever == null) {
 
