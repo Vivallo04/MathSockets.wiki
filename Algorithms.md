@@ -1,59 +1,61 @@
 The algorithms we development the MathSockets game are the following:
 
-`public void render(SpriteBatch batch) {`
+```
+public void render(SpriteBatch batch) {
 
-`int currentNode = 0;`
+    int currentNode = 0;
 
-`int i = 1; // x pos`
+int i = 1; // x pos
 
-`int j = 1; // y pos`
+int j = 1; // y pos
 
-`for (Tile tile: boardNodes) {`
+for (Tile tile: boardNodes) {
 
-`// in-line`
+// in-line
 
-`if (boardNodes.size() % i == 0 && i != 1) {`
+if (boardNodes.size() % i == 0 && i != 1) {
 
-`batch.draw(tile.getTileTexture(),`
+batch.draw(tile.getTileTexture(),
 
-`(i * tile.getWidth()) - 80,`
+(i * tile.getWidth()) - 80,
 
-`(Gdx.graphics.getHeight()`
+(Gdx.graphics.getHeight()
 
-`(j * tile.getHeight()))`
+(j * tile.getHeight()))
 
-`tile.getHeight() / 2,`
+tile.getHeight() / 2,
 
-`tile.getWidth(), tile.getHeight());`
+tile.getWidth(), tile.getHeight());
 
-`currentNode++;`
+currentNode++;
 
-`j++;`
+j++;
 
-`i = 1;`
+i = 1;
 
-`} else {`
+} else {
 
-`batch.draw(tile.getTileTexture(),`
+batch.draw(tile.getTileTexture(),
 
-`(i * tile.getHeight()) - 80,`
+(i * tile.getHeight()) - 80,
 
-`(Gdx.graphics.getHeight()`
+(Gdx.graphics.getHeight()
 
-`(j * tile.getHeight()))`
+(j * tile.getHeight()))
 
-`tile.getHeight() / 2,`
+tile.getHeight() / 2,
 
-`tile.getWidth(), tile.getHeight());`
+tile.getWidth(), tile.getHeight());
 
-`currentNode++;`
+currentNode++;
 
-`i++;`
+i++;
 
-`}`
+}
 
-`}`
+}
 
-`}`
+}
+```
 
 Depending on the entered board size the algorithm will iterate over the nodes of the DLL, get their texture and this will be drawn onto the screen, once the condition boardNodes.size() % i == 0 i != 1 is met, the position of X and Y of the tile will change to the next row.
