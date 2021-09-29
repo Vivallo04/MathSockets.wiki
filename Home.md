@@ -14,9 +14,9 @@ This document is the official documentation for the game Math Sockets. It explai
 - [Bugs](https://github.com/Vivallo04/MathSockets/wiki/G.-Bugs)
 
 ## Contributors
-1. @Vivallo04
-2. @Noemi2002
-3. @Crik845
+@Vivallo04
+@Noemi2002
+@Crik845
 
 ### References
 “The catalog of design patterns,” Refactoring.Guru. [Online]. Available: https://refactoring.guru/design-patterns/catalog. [Accessed: 24- Sep-2021].
