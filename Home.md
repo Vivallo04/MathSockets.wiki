@@ -13,14 +13,13 @@ This document is the official documentation for the game Math Sockets. It explai
 - [Algorithms](https://github.com/Vivallo04/MathSockets/wiki/F.-Algorithms)
 - [Bugs](https://github.com/Vivallo04/MathSockets/wiki/G.-Bugs)
 
-
----
-|        |   Math Sockets      |          |
+## Contributors
 | Andres Vivallo | Noemí Vargas | Cristian Montero|
 | Computer Engineering Department | Computer Engineering Department | Computer Engineering Department|
 | Instituto Tecnológico de Costa Rica | Instituto Tecnológico de Costa Rica | Instituto Tecnológico de Costa Rica |
 | Cartago, Costa Rica | Cartago, Costa Rica | Cartago, Costa Rica|
 | andresvivallo4@gmail.com | mimi2002@estudiantec.cr | cmontero255@gmail.com|
+
 
 ### References
 “The catalog of design patterns,” Refactoring.Guru. [Online]. Available: https://refactoring.guru/design-patterns/catalog. [Accessed: 24- Sep-2021].
