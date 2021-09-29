@@ -6,12 +6,12 @@ This document is the official documentation for the game Math Sockets. It explai
 
 - [Introduction](https://github.com/Vivallo04/MathSockets/wiki/I.-INTRODUCTION)
 - [Specifications](https://github.com/Vivallo04/MathSockets/wiki/1.-Maintaining-the-Integrity-of-the-Specifications) 
-- [Class Diagram](https://github.com/Vivallo04/MathSockets/wiki/B.-Class-Diagram)
-- [Design Patterns used in the solution](https://github.com/Vivallo04/MathSockets/wiki/C.-Design-Patterns)
+- [Class Diagram](https://github.com/Vivallo04/MathSockets/wiki/Class-Diagram)
+- [Design Patterns used in the solution](https://github.com/Vivallo04/MathSockets/wiki/Design-Patterns)
 - [Game States](https://github.com/Vivallo04/MathSockets/wiki/D.-Main-Game-States)
 - [Data Structures](https://github.com/Vivallo04/MathSockets/wiki/E.-Data-Structures)
-- [Algorithms](https://github.com/Vivallo04/MathSockets/wiki/F.-Algorithms)
-- [Bugs](https://github.com/Vivallo04/MathSockets/wiki/G.-Bugs)
+- [Algorithms](https://github.com/Vivallo04/MathSockets/wiki/Algorithms)
+- [Bugs](https://github.com/Vivallo04/MathSockets/wiki/Bugs)
 
 ## Contributors
 1. @Vivallo04
