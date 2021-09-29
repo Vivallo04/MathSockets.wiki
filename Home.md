@@ -4,7 +4,6 @@ This document is the official documentation for the game Math Sockets. It explai
 
 ## Index
 
-- [Introduction](https://github.com/Vivallo04/MathSockets/wiki/I.-INTRODUCTION)
 - [Specifications](https://github.com/Vivallo04/MathSockets/wiki/1.-Maintaining-the-Integrity-of-the-Specifications) 
 - [Class Diagram](https://github.com/Vivallo04/MathSockets/wiki/Class-Diagram)
 - [Design Patterns used in the solution](https://github.com/Vivallo04/MathSockets/wiki/Design-Patterns)
