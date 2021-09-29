@@ -11,11 +11,8 @@ public static GServer getGServerInstance(){
     if (gameSever == null) {
 
         gameSever = new GServer();
-
     }
-
     return gameSever;
-
 }
 ```
 
