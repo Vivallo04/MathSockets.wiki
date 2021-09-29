@@ -17,6 +17,12 @@ private GServer() throws IOException { init(); }
 
 `}`
 
+`dvh dkvh
+
+as cka vd
+
+dk dsk`
+
 Observer: Observer is a behavioral design pattern that lets you define a subscription mechanism to notify multiple objects about any events that happen to the object they’re observing. The Observer pattern handles the server requests and sends a JSON file to the clients stored in an array.
 
 Abstract Factory: Abstract Factory is a creational design pattern that lets you produce families of related objects without specifying their concrete classes. We use the Abstract Factory method for randomly populating the tiles on the game Board.
